@@ -8,7 +8,7 @@ X-WR-CALNAME:لتسا؛ خلاصه‌ی روزانه‌ی اطلاعیه‌
 X-WR-TIMEZONE:Asia/Tehran
 BEGIN:VEVENT
 UID:8a5a0d5d1414abdb63e8@letsa.ir
-DTSTAMP:20261201T075303Z
+DTSTAMP:20261201T090834Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:امتحان: آزمون در تاریخ ۱۳ آذرماه ۱۴۰۵
@@ -16,5 +16,23 @@ SUMMARY:امتحان: آزمون در تاریخ ۱۳ آذرماه ۱۴۰۵
  انگین نمره سه نفر اول در هر شغل-شهرستان ا
  ست
 URL:https://letsa.ir/d/2026-10-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:12e1c21f33cef75821f7@letsa.ir
+DTSTAMP:20261201T090834Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:رویداد: شروع اجرای برنامه شناسایی مع
+ لمان نمونه
+URL:https://letsa.ir/d/2026-12-01/
+END:VEVENT
+BEGIN:VEVENT
+UID:2283941de712ef349792@letsa.ir
+DTSTAMP:20261201T090834Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:رویداد: پایان اجرای برنامه شناسایی م
+ علمان نمونه
+URL:https://letsa.ir/d/2026-12-01/
 END:VEVENT
 END:VCALENDAR
