@@ -7,19 +7,8 @@ X-WR-CALNAME:لتسا؛ خلاصه‌ی روزانه‌ی اطلاعیه‌
  ها و بخشنامه‌های آموزشی
 X-WR-TIMEZONE:Asia/Tehran
 BEGIN:VEVENT
-UID:8a5a0d5d1414abdb63e8@letsa.ir
-DTSTAMP:20261211T084246Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:امتحان: آزمون در تاریخ ۱۳ آذرماه ۱۴۰۵
-  برگزار می‌شود و شرط قبولی کسب ۵۰ درصد می
- انگین نمره سه نفر اول در هر شغل-شهرستان ا
- ست
-URL:https://letsa.ir/d/2026-10-12/
-END:VEVENT
-BEGIN:VEVENT
 UID:e521d0acfef16170d978@letsa.ir
-DTSTAMP:20261211T084246Z
+DTSTAMP:20261212T091011Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:مهلت: پرداخت‌ها تا ۲۰ آذر مهلت دارند
@@ -27,7 +16,7 @@ URL:https://letsa.ir/d/2026-12-03/
 END:VEVENT
 BEGIN:VEVENT
 UID:12e1c21f33cef75821f7@letsa.ir
-DTSTAMP:20261211T084246Z
+DTSTAMP:20261212T091011Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:رویداد: شروع اجرای برنامه شناسایی مع
@@ -35,8 +24,28 @@ SUMMARY:رویداد: شروع اجرای برنامه شناسایی مع
 URL:https://letsa.ir/d/2026-12-01/
 END:VEVENT
 BEGIN:VEVENT
+UID:911ec7ef6480998df686@letsa.ir
+DTSTAMP:20261212T091011Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:مهلت: مهلت نهایی ثبت نتایج ارزشیابی ت
+ کوینی نوبت اول دوره اول متوسطه (ساعت 23:00)
+URL:https://letsa.ir/d/2026-12-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:056b041745fff675cc64@letsa.ir
+DTSTAMP:20261212T091011Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:مهلت: مهلت ثبت نتایج ارزشیابی تکوینی 
+ (مستمر) نوبت/نیم‌سال اول دوره دوم متوسطه 
+ در سامانه سیدا حداکثر تا ۲۵ آذرماه ۱۴۰۵ ت
+ مدید شد
+URL:https://letsa.ir/d/2026-12-12/
+END:VEVENT
+BEGIN:VEVENT
 UID:2283941de712ef349792@letsa.ir
-DTSTAMP:20261211T084246Z
+DTSTAMP:20261212T091011Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:رویداد: پایان اجرای برنامه شناسایی م
