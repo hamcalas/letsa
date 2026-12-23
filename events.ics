@@ -7,40 +7,8 @@ X-WR-CALNAME:لتسا؛ خلاصه‌ی روزانه‌ی اطلاعیه‌
  ها و بخشنامه‌های آموزشی
 X-WR-TIMEZONE:Asia/Tehran
 BEGIN:VEVENT
-UID:930f6cda30a391bb15a4@letsa.ir
-DTSTAMP:20261222T235539Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:مهلت: ثبت نتایج ارزشیابی تکوینی (مستم
- ر) نوبت/نیم‌سال اول سال تحصیلی ۱۴۰۶‑۱۴۰
- ۵ دوره دوم متوسطه در سامانه سیدا تا ۲۴ آذ
- رماه ۱۴۰۵ ساعت ۲۳:۵۹ تمدید شده است و تاری
- خ ۲۵ آذرماه ۱۴۰۵ شامل این مهلت نمی‌شود
-URL:https://letsa.ir/d/2026-12-15/
-END:VEVENT
-BEGIN:VEVENT
-UID:911ec7ef6480998df686@letsa.ir
-DTSTAMP:20261222T235539Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:مهلت: مهلت نهایی ثبت نتایج ارزشیابی ت
- کوینی نوبت اول دوره اول متوسطه (ساعت 23:00)
-URL:https://letsa.ir/d/2026-12-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:056b041745fff675cc64@letsa.ir
-DTSTAMP:20261222T235539Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:مهلت: مهلت ثبت نتایج ارزشیابی تکوینی 
- (مستمر) نوبت/نیم‌سال اول دوره دوم متوسطه 
- در سامانه سیدا حداکثر تا ۲۵ آذرماه ۱۴۰۵ ت
- مدید شد
-URL:https://letsa.ir/d/2026-12-12/
-END:VEVENT
-BEGIN:VEVENT
 UID:2283941de712ef349792@letsa.ir
-DTSTAMP:20261222T235539Z
+DTSTAMP:20261223T220631Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:رویداد: پایان اجرای برنامه شناسایی م
@@ -49,7 +17,7 @@ URL:https://letsa.ir/d/2026-12-01/
 END:VEVENT
 BEGIN:VEVENT
 UID:79e3ed3c63c7e4ac752d@letsa.ir
-DTSTAMP:20261222T235539Z
+DTSTAMP:20261223T220631Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:مهلت: مهلت ثبت‌نام در مرحله مدرسه‌ا
@@ -60,7 +28,7 @@ URL:https://letsa.ir/d/2026-12-19/
 END:VEVENT
 BEGIN:VEVENT
 UID:b7ff604affb4e71bfc2f@letsa.ir
-DTSTAMP:20261222T235539Z
+DTSTAMP:20261223T220631Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:مهلت: مهلت ثبت نتایج ارزشیابی تکوینی 
@@ -71,7 +39,7 @@ URL:https://letsa.ir/d/2026-12-16/
 END:VEVENT
 BEGIN:VEVENT
 UID:fce03a54df48c18e288a@letsa.ir
-DTSTAMP:20261222T235539Z
+DTSTAMP:20261223T220631Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:امتحان: تغییر زمان شروع امتحانات دی‌
@@ -82,7 +50,7 @@ URL:https://letsa.ir/d/2026-12-16/
 END:VEVENT
 BEGIN:VEVENT
 UID:5b6f4fc0bbfad8098975@letsa.ir
-DTSTAMP:20261222T235539Z
+DTSTAMP:20261223T220631Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:مهلت: تغییر نمرات
